@@ -1,0 +1,10 @@
+{
+  "N1": 6407478,
+  "measured_seconds": 201.6502022,
+  "size_per_worker": 6407478,
+  "target_seconds": [
+    180.0,
+    210.0
+  ],
+  "task": "task1_mc"
+}
